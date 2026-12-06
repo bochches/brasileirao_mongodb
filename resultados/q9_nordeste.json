@@ -1,0 +1,213 @@
+{
+  "clubes": [
+    {
+      "_id": "Bahia",
+      "estado": "BA",
+      "temporadas": 12,
+      "melhor_posicao": 8,
+      "rebaixamentos": 3,
+      "pontos": 555,
+      "jogos": 464,
+      "anos": [
+        2003,
+        2011,
+        2012,
+        2013,
+        2014,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2023,
+        2024
+      ],
+      "aproveitamento": 39.87068965517241
+    },
+    {
+      "_id": "Sport",
+      "estado": "PE",
+      "temporadas": 11,
+      "melhor_posicao": 6,
+      "rebaixamentos": 4,
+      "pontos": 500,
+      "jogos": 418,
+      "anos": [
+        2007,
+        2008,
+        2009,
+        2012,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2020,
+        2021
+      ],
+      "aproveitamento": 39.87240829346093
+    },
+    {
+      "_id": "Vitoria",
+      "estado": "BA",
+      "temporadas": 11,
+      "melhor_posicao": 5,
+      "rebaixamentos": 4,
+      "pontos": 515,
+      "jogos": 434,
+      "anos": [
+        2003,
+        2004,
+        2008,
+        2009,
+        2010,
+        2013,
+        2014,
+        2016,
+        2017,
+        2018,
+        2024
+      ],
+      "aproveitamento": 39.55453149001536
+    },
+    {
+      "_id": "Fortaleza",
+      "estado": "CE",
+      "temporadas": 9,
+      "melhor_posicao": 4,
+      "rebaixamentos": 2,
+      "pontos": 471,
+      "jogos": 354,
+      "anos": [
+        2003,
+        2005,
+        2006,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "aproveitamento": 44.35028248587571
+    },
+    {
+      "_id": "Ceara",
+      "estado": "CE",
+      "temporadas": 7,
+      "melhor_posicao": 11,
+      "rebaixamentos": 2,
+      "pontos": 308,
+      "jogos": 266,
+      "anos": [
+        2010,
+        2011,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022
+      ],
+      "aproveitamento": 38.59649122807017
+    },
+    {
+      "_id": "Nautico",
+      "estado": "PE",
+      "temporadas": 5,
+      "melhor_posicao": 12,
+      "rebaixamentos": 2,
+      "pontos": 200,
+      "jogos": 190,
+      "anos": [
+        2007,
+        2008,
+        2009,
+        2012,
+        2013
+      ],
+      "aproveitamento": 35.08771929824561
+    },
+    {
+      "_id": "Santa Cruz",
+      "estado": "PE",
+      "temporadas": 2,
+      "melhor_posicao": 19,
+      "rebaixamentos": 2,
+      "pontos": 59,
+      "jogos": 76,
+      "anos": [
+        2006,
+        2016
+      ],
+      "aproveitamento": 25.877192982456144
+    },
+    {
+      "_id": "CSA",
+      "estado": "AL",
+      "temporadas": 1,
+      "melhor_posicao": 18,
+      "rebaixamentos": 1,
+      "pontos": 32,
+      "jogos": 38,
+      "anos": [
+        2019
+      ],
+      "aproveitamento": 28.07017543859649
+    },
+    {
+      "_id": "America-RN",
+      "estado": "RN",
+      "temporadas": 1,
+      "melhor_posicao": 20,
+      "rebaixamentos": 1,
+      "pontos": 17,
+      "jogos": 38,
+      "anos": [
+        2007
+      ],
+      "aproveitamento": 14.912280701754385
+    }
+  ],
+  "por_regiao": [
+    {
+      "_id": "Sudeste",
+      "participacoes": 238,
+      "titulos": 22,
+      "pontos": 13536,
+      "jogos": 9283,
+      "aproveitamento": 48.604976839383816
+    },
+    {
+      "_id": "Sul",
+      "participacoes": 122,
+      "titulos": 0,
+      "pontos": 6383,
+      "jogos": 4787,
+      "aproveitamento": 44.44676554557482
+    },
+    {
+      "_id": "Nordeste",
+      "participacoes": 59,
+      "titulos": 0,
+      "pontos": 2657,
+      "jogos": 2278,
+      "aproveitamento": 38.87913374304946
+    },
+    {
+      "_id": "Centro-Oeste",
+      "participacoes": 28,
+      "titulos": 0,
+      "pontos": 1304,
+      "jogos": 1088,
+      "aproveitamento": 39.950980392156865
+    },
+    {
+      "_id": "Norte",
+      "participacoes": 3,
+      "titulos": 0,
+      "pontos": 154,
+      "jogos": 134,
+      "aproveitamento": 38.308457711442784
+    }
+  ]
+}

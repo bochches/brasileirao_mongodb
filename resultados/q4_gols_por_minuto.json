@@ -1,0 +1,44 @@
+[
+  {
+    "_id": 0,
+    "gols": 1201,
+    "nos_acrescimos": 0,
+    "faixa": "0-15",
+    "pct": 12.179292161038434
+  },
+  {
+    "_id": 16,
+    "gols": 1330,
+    "nos_acrescimos": 0,
+    "faixa": "16-30",
+    "pct": 13.48747591522158
+  },
+  {
+    "_id": 31,
+    "gols": 1838,
+    "nos_acrescimos": 343,
+    "faixa": "31-45 (+acréscimos)",
+    "pct": 18.639083257276138
+  },
+  {
+    "_id": 46,
+    "gols": 1548,
+    "nos_acrescimos": 0,
+    "faixa": "46-60",
+    "pct": 15.69820505019775
+  },
+  {
+    "_id": 61,
+    "gols": 1623,
+    "nos_acrescimos": 0,
+    "faixa": "61-75",
+    "pct": 16.458777000304227
+  },
+  {
+    "_id": 76,
+    "gols": 2321,
+    "nos_acrescimos": 682,
+    "faixa": "76-90 (+acréscimos)",
+    "pct": 23.53716661596187
+  }
+]

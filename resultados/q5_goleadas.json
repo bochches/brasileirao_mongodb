@@ -1,0 +1,122 @@
+[
+  {
+    "_id": 66,
+    "temporada": 2003,
+    "rodada": 6,
+    "data": "2003-04-27 16:00:00",
+    "arena": "Serra Dourada",
+    "diferenca": 7,
+    "mandante": "Goias",
+    "gols_mandante": 7,
+    "visitante": "Juventude",
+    "gols_visitante": 0
+  },
+  {
+    "_id": 548,
+    "temporada": 2003,
+    "rodada": 46,
+    "data": "2003-12-14 16:00:00",
+    "arena": "Fonte Nova",
+    "diferenca": 7,
+    "mandante": "Bahia",
+    "gols_mandante": 0,
+    "visitante": "Cruzeiro",
+    "gols_visitante": 7
+  },
+  {
+    "_id": 937,
+    "temporada": 2004,
+    "rodada": 33,
+    "data": "2004-09-28 20:30:00",
+    "arena": "Morumbi",
+    "diferenca": 7,
+    "mandante": "Sao Paulo",
+    "gols_mandante": 7,
+    "visitante": "Paysandu",
+    "gols_visitante": 0
+  },
+  {
+    "_id": 1003,
+    "temporada": 2004,
+    "rodada": 38,
+    "data": "2004-10-27 20:30:00",
+    "arena": "Raulino de Oliveira",
+    "diferenca": 6,
+    "mandante": "Fluminense",
+    "gols_mandante": 7,
+    "visitante": "Juventude",
+    "gols_visitante": 1
+  },
+  {
+    "_id": 1505,
+    "temporada": 2005,
+    "rodada": 37,
+    "data": "2005-11-06 16:00:00",
+    "arena": "Pacaembu",
+    "diferenca": 6,
+    "mandante": "Corinthians",
+    "gols_mandante": 7,
+    "visitante": "Santos",
+    "gols_visitante": 1
+  },
+  {
+    "_id": 2448,
+    "temporada": 2008,
+    "rodada": 14,
+    "data": "2008-07-17 20:30:00",
+    "arena": "Orlando Scarpelli",
+    "diferenca": 6,
+    "mandante": "Figueirense",
+    "gols_mandante": 1,
+    "visitante": "Gremio",
+    "gols_visitante": 7
+  },
+  {
+    "_id": 8302,
+    "temporada": 2023,
+    "rodada": 28,
+    "data": "2023-10-22 16:00:00",
+    "arena": "Estádio Beira-Rio",
+    "diferenca": 6,
+    "mandante": "Internacional",
+    "gols_mandante": 7,
+    "visitante": "Santos",
+    "gols_visitante": 1
+  },
+  {
+    "_id": 285,
+    "temporada": 2003,
+    "rodada": 24,
+    "data": "2003-08-07 20:30:00",
+    "arena": "Maracanã",
+    "diferenca": 6,
+    "mandante": "Flamengo",
+    "gols_mandante": 6,
+    "visitante": "Bahia",
+    "gols_visitante": 0
+  },
+  {
+    "_id": 477,
+    "temporada": 2003,
+    "rodada": 40,
+    "data": "2003-11-02 16:00:00",
+    "arena": "Orlando Scarpelli",
+    "diferenca": 6,
+    "mandante": "Figueirense",
+    "gols_mandante": 6,
+    "visitante": "Paysandu",
+    "gols_visitante": 0
+  },
+  {
+    "_id": 728,
+    "temporada": 2004,
+    "rodada": 15,
+    "data": "2004-07-13 20:30:00",
+    "arena": "Arena da Baixada",
+    "diferenca": 6,
+    "mandante": "Athletico-PR",
+    "gols_mandante": 6,
+    "visitante": "Goias",
+    "gols_visitante": 0
+  }
+]

@@ -1,0 +1,46 @@
+{
+  "posse": [
+    {
+      "_id": "empatou",
+      "jogos": 915
+    },
+    {
+      "_id": "igual",
+      "jogos": 9
+    },
+    {
+      "_id": "perdeu",
+      "jogos": 1384
+    },
+    {
+      "_id": "venceu",
+      "jogos": 1102
+    }
+  ],
+  "chutes_no_alvo": [
+    {
+      "_id": "empatou",
+      "jogos": 645
+    },
+    {
+      "_id": "igual",
+      "jogos": 1036
+    },
+    {
+      "_id": "perdeu",
+      "jogos": 445
+    },
+    {
+      "_id": "venceu",
+      "jogos": 1284
+    }
+  ],
+  "temporadas": [
+    {
+      "_id": null,
+      "de": 2014,
+      "ate": 2023,
+      "jogos": 3410
+    }
+  ]
+}

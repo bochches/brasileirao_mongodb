@@ -1,0 +1,204 @@
+[
+  {
+    "_id": "Gabriel Barbosa",
+    "gols": 112,
+    "penaltis": 25,
+    "clubes": [
+      {
+        "clube": "Flamengo",
+        "gols": 71
+      },
+      {
+        "clube": "Santos",
+        "gols": 41
+      }
+    ]
+  },
+  {
+    "_id": "Fred",
+    "gols": 81,
+    "penaltis": 15,
+    "clubes": [
+      {
+        "clube": "Fluminense",
+        "gols": 40
+      },
+      {
+        "clube": "Atletico-MG",
+        "gols": 24
+      },
+      {
+        "clube": "Cruzeiro",
+        "gols": 8
+      },
+      {
+        "clube": "Goias",
+        "gols": 6
+      },
+      {
+        "clube": "Gremio",
+        "gols": 2
+      },
+      {
+        "clube": "Vitoria",
+        "gols": 1
+      }
+    ]
+  },
+  {
+    "_id": "Diego Souza",
+    "gols": 80,
+    "penaltis": 15,
+    "clubes": [
+      {
+        "clube": "Sport",
+        "gols": 38
+      },
+      {
+        "clube": "Gremio",
+        "gols": 23
+      },
+      {
+        "clube": "Sao Paulo",
+        "gols": 12
+      },
+      {
+        "clube": "Botafogo-RJ",
+        "gols": 7
+      }
+    ]
+  },
+  {
+    "_id": "Luciano da Rocha Neves",
+    "gols": 75,
+    "penaltis": 8,
+    "clubes": [
+      {
+        "clube": "Sao Paulo",
+        "gols": 53
+      },
+      {
+        "clube": "Corinthians",
+        "gols": 12
+      },
+      {
+        "clube": "Gremio",
+        "gols": 5
+      },
+      {
+        "clube": "Fluminense",
+        "gols": 5
+      }
+    ]
+  },
+  {
+    "_id": "Pedro",
+    "gols": 72,
+    "penaltis": 10,
+    "clubes": [
+      {
+        "clube": "Flamengo",
+        "gols": 55
+      },
+      {
+        "clube": "Fluminense",
+        "gols": 17
+      }
+    ]
+  },
+  {
+    "_id": "Bruno Henrique",
+    "gols": 66,
+    "penaltis": 2,
+    "clubes": [
+      {
+        "clube": "Flamengo",
+        "gols": 50
+      },
+      {
+        "clube": "Santos",
+        "gols": 9
+      },
+      {
+        "clube": "Goias",
+        "gols": 7
+      }
+    ]
+  },
+  {
+    "_id": "Eduardo Sasha",
+    "gols": 59,
+    "penaltis": 4,
+    "clubes": [
+      {
+        "clube": "Bragantino",
+        "gols": 19
+      },
+      {
+        "clube": "Santos",
+        "gols": 15
+      },
+      {
+        "clube": "Atletico-MG",
+        "gols": 14
+      },
+      {
+        "clube": "Internacional",
+        "gols": 11
+      }
+    ]
+  },
+  {
+    "_id": "Giorgian De Arrascaeta",
+    "gols": 59,
+    "penaltis": 2,
+    "clubes": [
+      {
+        "clube": "Flamengo",
+        "gols": 37
+      },
+      {
+        "clube": "Cruzeiro",
+        "gols": 22
+      }
+    ]
+  },
+  {
+    "_id": "Eduardo Pereira Rodrigues",
+    "gols": 56,
+    "penaltis": 0,
+    "clubes": [
+      {
+        "clube": "Palmeiras",
+        "gols": 53
+      },
+      {
+        "clube": "Gremio",
+        "gols": 3
+      }
+    ]
+  },
+  {
+    "_id": "Gilberto Oliveira Souza Junior",
+    "gols": 56,
+    "penaltis": 10,
+    "clubes": [
+      {
+        "clube": "Bahia",
+        "gols": 46
+      },
+      {
+        "clube": "Sao Paulo",
+        "gols": 4
+      },
+      {
+        "clube": "Cruzeiro",
+        "gols": 3
+      },
+      {
+        "clube": "Juventude",
+        "gols": 3
+      }
+    ]
+  }
+]

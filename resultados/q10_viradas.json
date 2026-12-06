@@ -1,0 +1,80 @@
+{
+  "geral": [
+    {
+      "_id": "venceu",
+      "jogos": 2678
+    },
+    {
+      "_id": "empatou",
+      "jogos": 756
+    },
+    {
+      "_id": "perdeu",
+      "jogos": 385
+    }
+  ],
+  "viradas": [
+    {
+      "_id": "Atletico-MG",
+      "viradas": 34
+    },
+    {
+      "_id": "Athletico-PR",
+      "viradas": 26
+    },
+    {
+      "_id": "Flamengo",
+      "viradas": 26
+    },
+    {
+      "_id": "Palmeiras",
+      "viradas": 23
+    },
+    {
+      "_id": "Corinthians",
+      "viradas": 21
+    },
+    {
+      "_id": "Cruzeiro",
+      "viradas": 21
+    },
+    {
+      "_id": "Fluminense",
+      "viradas": 21
+    },
+    {
+      "_id": "Gremio",
+      "viradas": 21
+    },
+    {
+      "_id": "Internacional",
+      "viradas": 21
+    },
+    {
+      "_id": "Sao Paulo",
+      "viradas": 18
+    }
+  ],
+  "viradas_sofridas": [
+    {
+      "_id": "Fluminense",
+      "viradas_sofridas": 28
+    },
+    {
+      "_id": "Athletico-PR",
+      "viradas_sofridas": 20
+    },
+    {
+      "_id": "Sao Paulo",
+      "viradas_sofridas": 20
+    },
+    {
+      "_id": "Coritiba",
+      "viradas_sofridas": 19
+    },
+    {
+      "_id": "Bahia",
+      "viradas_sofridas": 18
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+[
+  {
+    "_id": "Coritiba",
+    "jogos": 266,
+    "cartoes": 766,
+    "vermelhos": 40,
+    "por_jogo": 2.8796992481203008
+  },
+  {
+    "_id": "Juventude",
+    "jogos": 114,
+    "cartoes": 327,
+    "vermelhos": 24,
+    "por_jogo": 2.8684210526315788
+  },
+  {
+    "_id": "Figueirense",
+    "jogos": 114,
+    "cartoes": 324,
+    "vermelhos": 23,
+    "por_jogo": 2.8421052631578947
+  },
+  {
+    "_id": "Vasco",
+    "jogos": 266,
+    "cartoes": 753,
+    "vermelhos": 48,
+    "por_jogo": 2.830827067669173
+  },
+  {
+    "_id": "Vitoria",
+    "jogos": 190,
+    "cartoes": 527,
+    "vermelhos": 28,
+    "por_jogo": 2.7736842105263158
+  },
+  {
+    "_id": "Internacional",
+    "jogos": 380,
+    "cartoes": 1038,
+    "vermelhos": 56,
+    "por_jogo": 2.731578947368421
+  },
+  {
+    "_id": "Ponte Preta",
+    "jogos": 114,
+    "cartoes": 308,
+    "vermelhos": 17,
+    "por_jogo": 2.7017543859649122
+  },
+  {
+    "_id": "Avai",
+    "jogos": 152,
+    "cartoes": 406,
+    "vermelhos": 22,
+    "por_jogo": 2.6710526315789473
+  },
+  {
+    "_id": "Goias",
+    "jogos": 228,
+    "cartoes": 609,
+    "vermelhos": 27,
+    "por_jogo": 2.6710526315789473
+  },
+  {
+    "_id": "Ceara",
+    "jogos": 190,
+    "cartoes": 504,
+    "vermelhos": 25,
+    "por_jogo": 2.6526315789473682
+  },
+  {
+    "_id": "Atletico-GO",
+    "jogos": 190,
+    "cartoes": 494,
+    "vermelhos": 31,
+    "por_jogo": 2.6
+  },
+  {
+    "_id": "Fluminense",
+    "jogos": 418,
+    "cartoes": 1076,
+    "vermelhos": 65,
+    "por_jogo": 2.574162679425837
+  },
+  {
+    "_id": "Bragantino",
+    "jogos": 190,
+    "cartoes": 486,
+    "vermelhos": 23,
+    "por_jogo": 2.557894736842105
+  },
+  {
+    "_id": "Cruzeiro",
+    "jogos": 304,
+    "cartoes": 769,
+    "vermelhos": 39,
+    "por_jogo": 2.5296052631578947
+  },
+  {
+    "_id": "Botafogo-RJ",
+    "jogos": 342,
+    "cartoes": 862,
+    "vermelhos": 42,
+    "por_jogo": 2.52046783625731
+  },
+  {
+    "_id": "Sao Paulo",
+    "jogos": 418,
+    "cartoes": 1051,
+    "vermelhos": 51,
+    "por_jogo": 2.514354066985646
+  },
+  {
+    "_id": "Santos",
+    "jogos": 380,
+    "cartoes": 950,
+    "vermelhos": 52,
+    "por_jogo": 2.5
+  },
+  {
+    "_id": "Fortaleza",
+    "jogos": 228,
+    "cartoes": 565,
+    "vermelhos": 33,
+    "por_jogo": 2.4780701754385963
+  },
+  {
+    "_id": "Palmeiras",
+    "jogos": 418,
+    "cartoes": 1033,
+    "vermelhos": 51,
+    "por_jogo": 2.471291866028708
+  },
+  {
+    "_id": "Gremio",
+    "jogos": 380,
+    "cartoes": 933,
+    "vermelhos": 44,
+    "por_jogo": 2.455263157894737
+  },
+  {
+    "_id": "Cuiaba",
+    "jogos": 152,
+    "cartoes": 373,
+    "vermelhos": 17,
+    "por_jogo": 2.4539473684210527
+  },
+  {
+    "_id": "Bahia",
+    "jogos": 304,
+    "cartoes": 744,
+    "vermelhos": 42,
+    "por_jogo": 2.4473684210526314
+  },
+  {
+    "_id": "Atletico-MG",
+    "jogos": 417,
+    "cartoes": 994,
+    "vermelhos": 44,
+    "por_jogo": 2.383693045563549
+  },
+  {
+    "_id": "Athletico-PR",
+    "jogos": 418,
+    "cartoes": 977,
+    "vermelhos": 39,
+    "por_jogo": 2.3373205741626792
+  },
+  {
+    "_id": "Sport",
+    "jogos": 266,
+    "cartoes": 611,
+    "vermelhos": 27,
+    "por_jogo": 2.2969924812030076
+  },
+  {
+    "_id": "Flamengo",
+    "jogos": 418,
+    "cartoes": 933,
+    "vermelhos": 49,
+    "por_jogo": 2.2320574162679425
+  },
+  {
+    "_id": "Chapecoense",
+    "jogos": 265,
+    "cartoes": 587,
+    "vermelhos": 22,
+    "por_jogo": 2.2150943396226417
+  },
+  {
+    "_id": "America-MG",
+    "jogos": 190,
+    "cartoes": 418,
+    "vermelhos": 28,
+    "por_jogo": 2.2
+  },
+  {
+    "_id": "Corinthians",
+    "jogos": 418,
+    "cartoes": 905,
+    "vermelhos": 39,
+    "por_jogo": 2.165071770334928
+  }
+]

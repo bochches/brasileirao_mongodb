@@ -1,0 +1,150 @@
+[
+  {
+    "_id": "A. Moreira Ferreira",
+    "jogos": 152,
+    "pontos": 279,
+    "vitorias": 81,
+    "empates": 36,
+    "derrotas": 35,
+    "clubes": [
+      "Palmeiras"
+    ],
+    "aproveitamento": 61.18421052631579
+  },
+  {
+    "_id": "L. Scolari",
+    "jogos": 141,
+    "pontos": 251,
+    "vitorias": 71,
+    "empates": 38,
+    "derrotas": 32,
+    "clubes": [
+      "Atletico-MG",
+      "Athletico-PR",
+      "Gremio",
+      "Palmeiras"
+    ],
+    "aproveitamento": 59.33806146572104
+  },
+  {
+    "_id": "A. Stival",
+    "jogos": 212,
+    "pontos": 372,
+    "vitorias": 106,
+    "empates": 54,
+    "derrotas": 52,
+    "clubes": [
+      "Atletico-MG",
+      "Santos",
+      "Palmeiras",
+      "Sao Paulo",
+      "Corinthians",
+      "Athletico-PR"
+    ],
+    "aproveitamento": 58.490566037735846
+  },
+  {
+    "_id": "Renato Gaúcho",
+    "jogos": 256,
+    "pontos": 422,
+    "vitorias": 118,
+    "empates": 68,
+    "derrotas": 70,
+    "clubes": [
+      "Flamengo",
+      "Gremio"
+    ],
+    "aproveitamento": 54.947916666666664
+  },
+  {
+    "_id": "L. Culpi",
+    "jogos": 141,
+    "pontos": 232,
+    "vitorias": 65,
+    "empates": 37,
+    "derrotas": 39,
+    "clubes": [
+      "Fluminense",
+      "Atletico-MG",
+      "Santos"
+    ],
+    "aproveitamento": 54.84633569739953
+  },
+  {
+    "_id": "F. Carille",
+    "jogos": 102,
+    "pontos": 166,
+    "vitorias": 45,
+    "empates": 31,
+    "derrotas": 26,
+    "clubes": [
+      "Santos",
+      "Corinthians",
+      "Athletico-PR"
+    ],
+    "aproveitamento": 54.248366013071895
+  },
+  {
+    "_id": "D. Silvestre Júnior",
+    "jogos": 203,
+    "pontos": 328,
+    "vitorias": 94,
+    "empates": 46,
+    "derrotas": 63,
+    "clubes": [
+      "Flamengo",
+      "Sao Paulo",
+      "Palmeiras",
+      "Santos",
+      "Athletico-PR",
+      "Ceara"
+    ],
+    "aproveitamento": 53.858784893267654
+  },
+  {
+    "_id": "L. Venker de Menezes",
+    "jogos": 285,
+    "pontos": 450,
+    "vitorias": 122,
+    "empates": 84,
+    "derrotas": 79,
+    "clubes": [
+      "Bahia",
+      "Palmeiras",
+      "Corinthians",
+      "Cruzeiro",
+      "Fluminense",
+      "Internacional"
+    ],
+    "aproveitamento": 52.63157894736842
+  },
+  {
+    "_id": "J. Vojvoda",
+    "jogos": 151,
+    "pontos": 235,
+    "vitorias": 66,
+    "empates": 37,
+    "derrotas": 48,
+    "clubes": [
+      "Fortaleza"
+    ],
+    "aproveitamento": 51.87637969094923
+  },
+  {
+    "_id": "J. Mannarino",
+    "jogos": 127,
+    "pontos": 196,
+    "vitorias": 52,
+    "empates": 40,
+    "derrotas": 35,
+    "clubes": [
+      "Fortaleza",
+      "Vasco",
+      "Flamengo",
+      "Botafogo-RJ",
+      "Internacional",
+      "Cruzeiro"
+    ],
+    "aproveitamento": 51.44356955380578
+  }
+]

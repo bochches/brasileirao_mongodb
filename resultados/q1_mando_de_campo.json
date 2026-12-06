@@ -1,0 +1,200 @@
+[
+  {
+    "_id": 2003,
+    "jogos": 552,
+    "gols": 1593,
+    "pct_mandante": 53.80434782608695,
+    "pct_empate": 25.72463768115942,
+    "pct_visitante": 20.471014492753625,
+    "gols_por_jogo": 2.885869565217391
+  },
+  {
+    "_id": 2004,
+    "jogos": 552,
+    "gols": 1536,
+    "pct_mandante": 52.17391304347826,
+    "pct_empate": 25.36231884057971,
+    "pct_visitante": 22.463768115942027,
+    "gols_por_jogo": 2.782608695652174
+  },
+  {
+    "_id": 2005,
+    "jogos": 462,
+    "gols": 1448,
+    "pct_mandante": 50.865800865800864,
+    "pct_empate": 22.07792207792208,
+    "pct_visitante": 27.056277056277057,
+    "gols_por_jogo": 3.134199134199134
+  },
+  {
+    "_id": 2006,
+    "jogos": 380,
+    "gols": 1030,
+    "pct_mandante": 50.26315789473684,
+    "pct_empate": 25.526315789473685,
+    "pct_visitante": 24.210526315789473,
+    "gols_por_jogo": 2.710526315789474
+  },
+  {
+    "_id": 2007,
+    "jogos": 380,
+    "gols": 1047,
+    "pct_mandante": 50.526315789473685,
+    "pct_empate": 23.68421052631579,
+    "pct_visitante": 25.789473684210527,
+    "gols_por_jogo": 2.7552631578947366
+  },
+  {
+    "_id": 2008,
+    "jogos": 380,
+    "gols": 1035,
+    "pct_mandante": 54.73684210526316,
+    "pct_empate": 25.263157894736842,
+    "pct_visitante": 20.0,
+    "gols_por_jogo": 2.723684210526316
+  },
+  {
+    "_id": 2009,
+    "jogos": 380,
+    "gols": 1094,
+    "pct_mandante": 51.31578947368421,
+    "pct_empate": 26.842105263157894,
+    "pct_visitante": 21.842105263157894,
+    "gols_por_jogo": 2.8789473684210525
+  },
+  {
+    "_id": 2010,
+    "jogos": 380,
+    "gols": 978,
+    "pct_mandante": 47.10526315789474,
+    "pct_empate": 31.05263157894737,
+    "pct_visitante": 21.842105263157894,
+    "gols_por_jogo": 2.5736842105263156
+  },
+  {
+    "_id": 2011,
+    "jogos": 380,
+    "gols": 1017,
+    "pct_mandante": 48.421052631578945,
+    "pct_empate": 27.63157894736842,
+    "pct_visitante": 23.94736842105263,
+    "gols_por_jogo": 2.6763157894736844
+  },
+  {
+    "_id": 2012,
+    "jogos": 380,
+    "gols": 940,
+    "pct_mandante": 48.1578947368421,
+    "pct_empate": 27.63157894736842,
+    "pct_visitante": 24.210526315789473,
+    "gols_por_jogo": 2.473684210526316
+  },
+  {
+    "_id": 2013,
+    "jogos": 380,
+    "gols": 936,
+    "pct_mandante": 48.421052631578945,
+    "pct_empate": 28.42105263157895,
+    "pct_visitante": 23.157894736842106,
+    "gols_por_jogo": 2.463157894736842
+  },
+  {
+    "_id": 2014,
+    "jogos": 380,
+    "gols": 860,
+    "pct_mandante": 51.8421052631579,
+    "pct_empate": 24.210526315789473,
+    "pct_visitante": 23.94736842105263,
+    "gols_por_jogo": 2.263157894736842
+  },
+  {
+    "_id": 2015,
+    "jogos": 380,
+    "gols": 897,
+    "pct_mandante": 52.63157894736842,
+    "pct_empate": 23.94736842105263,
+    "pct_visitante": 23.42105263157895,
+    "gols_por_jogo": 2.360526315789474
+  },
+  {
+    "_id": 2016,
+    "jogos": 379,
+    "gols": 912,
+    "pct_mandante": 53.29815303430079,
+    "pct_empate": 24.80211081794195,
+    "pct_visitante": 21.899736147757256,
+    "gols_por_jogo": 2.4063324538258577
+  },
+  {
+    "_id": 2017,
+    "jogos": 380,
+    "gols": 923,
+    "pct_mandante": 43.94736842105263,
+    "pct_empate": 27.105263157894736,
+    "pct_visitante": 28.94736842105263,
+    "gols_por_jogo": 2.4289473684210527
+  },
+  {
+    "_id": 2018,
+    "jogos": 380,
+    "gols": 827,
+    "pct_mandante": 53.1578947368421,
+    "pct_empate": 28.94736842105263,
+    "pct_visitante": 17.894736842105264,
+    "gols_por_jogo": 2.1763157894736844
+  },
+  {
+    "_id": 2019,
+    "jogos": 380,
+    "gols": 876,
+    "pct_mandante": 48.421052631578945,
+    "pct_empate": 25.789473684210527,
+    "pct_visitante": 25.789473684210527,
+    "gols_por_jogo": 2.305263157894737
+  },
+  {
+    "_id": 2020,
+    "jogos": 380,
+    "gols": 944,
+    "pct_mandante": 45.0,
+    "pct_empate": 28.42105263157895,
+    "pct_visitante": 26.57894736842105,
+    "gols_por_jogo": 2.4842105263157896
+  },
+  {
+    "_id": 2021,
+    "jogos": 380,
+    "gols": 842,
+    "pct_mandante": 45.78947368421053,
+    "pct_empate": 29.736842105263158,
+    "pct_visitante": 24.473684210526315,
+    "gols_por_jogo": 2.2157894736842105
+  },
+  {
+    "_id": 2022,
+    "jogos": 380,
+    "gols": 905,
+    "pct_mandante": 44.21052631578947,
+    "pct_empate": 28.42105263157895,
+    "pct_visitante": 27.36842105263158,
+    "gols_por_jogo": 2.3815789473684212
+  },
+  {
+    "_id": 2023,
+    "jogos": 380,
+    "gols": 946,
+    "pct_mandante": 46.8421052631579,
+    "pct_empate": 25.789473684210527,
+    "pct_visitante": 27.36842105263158,
+    "gols_por_jogo": 2.4894736842105263
+  },
+  {
+    "_id": 2024,
+    "jogos": 380,
+    "gols": 929,
+    "pct_mandante": 47.36842105263158,
+    "pct_empate": 26.57894736842105,
+    "pct_visitante": 26.05263157894737,
+    "gols_por_jogo": 2.444736842105263
+  }
+]
